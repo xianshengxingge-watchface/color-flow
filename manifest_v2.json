@@ -1,0 +1,42 @@
+{
+  "item": {
+    "id": "979821157096",
+    "restype": "watchface",
+    "name": "色流",
+    "description": "一条色彩的分界线扫过大数字，上下两种颜色轮流占据表盘。",
+    "preview": [
+      "media/1-O66.png",
+      "media/3-P62.png",
+      "media/5-AOD.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "xianshengxingge",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.15",
+      "file_name": "downloads/xmb10.bin",
+      "versionCode": 65551
+    },
+    "xmb11": {
+      "version": "1.0.7",
+      "file_name": "downloads/xmb11.bin",
+      "versionCode": 65543
+    },
+    "xmws5": {
+      "version": "1.0.6",
+      "file_name": "downloads/xmws5.bin",
+      "versionCode": 65542
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
